@@ -16,11 +16,11 @@ This repository has diferent files such as:
 * * * * In this case the program will as you to select one single image then the program will auotomatically runs and display the single particles detection and picking.
 
 * * * * Finally, there is a GUI version called "Guide User Interface_GUI" which is all in one, you need just to go directly to the "AutoCryoPicking" or "AutoCryoPicking" then run it.
- - the system will asks again to upload one single cryo-EM image then there is some other options such as:
- - Load cryo-EM : for load any7 cryo-EM for testing.
- - Pre-processing (cryo-EM) : for doing the preprocessing task for the tested image.
- - Particles Detection and Picking: for detect and picking the particles in the tested image.
- - Performance Results: In this case 
+* * * * * The system will asks again to upload one single cryo-EM image then there is some other options such as:
+* * * * * Load cryo-EM : for load any7 cryo-EM for testing.
+* * * * * Pre-processing (cryo-EM) : for doing the preprocessing task for the tested image.
+* * * * * Particles Detection and Picking: for detect and picking the particles in the tested image.
+* * * * * Performance Results: In this case 
         - if you want to get the accuracy results and aother measurement you have to have a GT for each tested image we have already provide two images.
         - in this case, we have to select the GT image and the system will automatically calculate and display all the performnace results once you click of the "Particles Picking Accuracy"
         - cryo-EM projection: This task is to extract the BOX for each single particle.
