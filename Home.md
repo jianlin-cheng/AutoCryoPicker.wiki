@@ -5,7 +5,7 @@ The cryo-EM Images Dataset:
 * The dataset name is "EMPIAR-10146"- Apoferritin tutorial dataset for cisTEM.
 * Dataset description is avaliable in https://www.ebi.ac.uk/pdbe/emdb/empiar/entry/10146/#&gid=1&pid=1.
 
-* This repository has diferent files such as:
+This repository has diferent files such as:
 *  * The first folder is the "cryo-EM Dataset" which has diferent folders such as:
 *  * a-"Apoferritin_cryo-EM_Dataset_after_averaging_EMAN2" which is the cryo-EM after converted to PNG using EMAN2.
 *  * b-"Apoferritin_cryo-EM_Dataset_without_averaging" which is the same dataset image without averaging.
