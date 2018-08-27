@@ -15,7 +15,7 @@ This repository has diferent files such as:
 * * * * To run this task you have to go to the main matlab file "AutoPicker_Demo1" just you need to update the dataset folder directoty and CLICK run in matlab.
 * * * * In this case the program will as you to select one single image then the program will auotomatically runs and display the single particles detection and picking.
 
-Finally, there is a GUI version called "Guide User Interface_GUI" which is all in one, you need just to go directly to the "AutoCryoPicking" or "AutoCryoPicking" then run it.
+* * * * Finally, there is a GUI version called "Guide User Interface_GUI" which is all in one, you need just to go directly to the "AutoCryoPicking" or "AutoCryoPicking" then run it.
  - the system will asks again to upload one single cryo-EM image then there is some other options such as:
  - Load cryo-EM : for load any7 cryo-EM for testing.
  - Pre-processing (cryo-EM) : for doing the preprocessing task for the tested image.
