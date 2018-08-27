@@ -11,7 +11,7 @@ This repository has diferent files such as:
 1. "Apoferritin_cryo-EM_Dataset_without_averaging" which is the same dataset image without averaging.
 1. "Main File" which has all the matlab code files that are required to run the system.
 1. 1. The first matlab code folder is the "Pre-processing Stage" which is used to preprocessed the whole images dataset and plot the average results of the PSNR, SNR, and MSE, ans well as to the student-t test._`
-The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version._`
+1. 1. The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version._`
 
 
 
