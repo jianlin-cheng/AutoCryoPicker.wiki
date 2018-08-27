@@ -2,7 +2,7 @@ Welcome to the AutoCryoPicker (Unsupervised Learning Approach for Fully Automate
 
 The cryo-EM Images Dataset:
 * The dataset that has been used in this repository is dowloaded from the cryo-EM data bank "EMPIAR".
-* The dataset name is "EMPIAR-10146"- Apoferritin tutorial dataset for cisTEM.
+* # The dataset name is "EMPIAR-10146"- Apoferritin tutorial dataset for cisTEM.
 * Dataset description is avaliable in https://www.ebi.ac.uk/pdbe/emdb/empiar/entry/10146/#&gid=1&pid=1.
 
 This repository has diferent files such as:
