@@ -10,8 +10,12 @@ This repository has diferent files such as:
 1. "Apoferritin_cryo-EM_Dataset_after_averaging_EMAN2" which is the cryo-EM after converted to PNG using EMAN2.
 1. "Apoferritin_cryo-EM_Dataset_without_averaging" which is the same dataset image without averaging.
 1. "Main File" which has all the matlab code files that are required to run the system.
-* The first matlab code folder is the "Pre-processing Stage" which is used to preprocessed the whole images dataset and plot the average results of the PSNR, SNR, and MSE, ans well as to the student-t test.
-* The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version.
+_The first matlab code folder is the "Pre-processing Stage" which is used to preprocessed the whole images dataset and plot the average results of the PSNR, SNR, and MSE, ans well as to the student-t test._
+_The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version._
+
+
+
+
 * * * * To run this task you have to go to the main matlab file "AutoPicker_Demo1" just you need to update the dataset folder directoty and CLICK run in matlab.
 * * * * In this case the program will as you to select one single image then the program will auotomatically runs and display the single particles detection and picking.
 
