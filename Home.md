@@ -7,7 +7,7 @@ The cryo-EM Images Dataset:
 
 This repository has diferent files such as:
 * The first folder is the "cryo-EM Dataset" which has diferent folders such as:
-  a-"Apoferritin_cryo-EM_Dataset_after_averaging_EMAN2" which is the cryo-EM after converted to PNG using EMAN2.
+* * *   a-"Apoferritin_cryo-EM_Dataset_after_averaging_EMAN2" which is the cryo-EM after converted to PNG using EMAN2.
   b-"Apoferritin_cryo-EM_Dataset_without_averaging" which is the same dataset image without averaging.
   c-"Main File" which has all the matlab code files that is required to run the system.
 
