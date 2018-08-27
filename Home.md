@@ -9,13 +9,13 @@ This repository has diferent files such as:
 * The first folder is the "cryo-EM Dataset" which has diferent folders such as:
 * *   a-"Apoferritin_cryo-EM_Dataset_after_averaging_EMAN2" which is the cryo-EM after converted to PNG using EMAN2.
 * *   b-"Apoferritin_cryo-EM_Dataset_without_averaging" which is the same dataset image without averaging.
-* *   c-"Main File" which has all the matlab code files that is required to run the system.
+* *   c-"Main File" which has all the matlab code files that are required to run the system.
 * * * The first matlab code folder is the "Pre-processing Stage" which is used to preprocessed the whole images dataset and plot the average results of the PSNR, SNR, and MSE, ans well as to the student-t test.
+* * * The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version.
+* * * * To run this task you have to go to the main matlab file "AutoPicker_Demo1" just you need to update the dataset folder directoty and CLICK run in matlab.
+* * * * In this case the program will as you to select one single image then the program will auotomatically runs and display the single particles detection and picking.
 
-b- The second folder is the "Signle Particle Detection_Demo" which is the single particle picking without the GUI version.
-   - To run this task you have to go to the main matlab file "AutoPicker_Demo1" just you need to update the dataset folder directoty and CLICK run in matlab.
-   - In this case the program will as you to select one single image then the program will auotomatically runs and display the single particles detection and picking.
-c- Finally, there is a GUI version called "Guide User Interface_GUI" which is all in one, you need just to go directly to the "AutoCryoPicking" or "AutoCryoPicking" then run it.
+Finally, there is a GUI version called "Guide User Interface_GUI" which is all in one, you need just to go directly to the "AutoCryoPicking" or "AutoCryoPicking" then run it.
  - the system will asks again to upload one single cryo-EM image then there is some other options such as:
  - Load cryo-EM : for load any7 cryo-EM for testing.
  - Pre-processing (cryo-EM) : for doing the preprocessing task for the tested image.
